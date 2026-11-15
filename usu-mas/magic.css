@@ -84,11 +84,11 @@ nav a:hover {
 }
 
 nav a:active {
-  background-color: #4494DA;
+  background-color: #2A6FB0;
   color: #FFFFFF;
 }
 
-nav a:focus {
+a:focus {
   outline: 3px solid #4494DA;
   outline-offset: 2px;
 }
@@ -139,7 +139,7 @@ footer {
   position: absolute;
   top: 1.25em;
   right: 1.5em;
-  background-color: #4494DA;
+  background-color: #2A6FB0;
   color: #FFFFFF;
   font-size: .7em;
   font-weight: bold;
@@ -190,24 +190,24 @@ figcaption {
 /* Tables */
 
 table {
-width: 100%;
-border-collapse: collapse;
-margin-top: 1em;
-}
-
-th,
-td {
-padding: .75em 1em;
-text-align: left;
-border-bottom: 1px solid #DCE6F5;
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
 }
 
 caption {
   text-align: left;
   font-style: italic;
-  font-size: 0.85em;
+  font-size: .85em;
   color: #5A6878;
-  padding-bottom: 0.75em;
+  padding-bottom: .75em;
+}
+
+th,
+td {
+  padding: .75em 1em;
+  text-align: left;
+  border-bottom: 1px solid #DCE6F5;
 }
 
 thead th {
@@ -216,7 +216,18 @@ thead th {
 }
 
 tbody tr:nth-of-type(even) {
-background-color: #F3F7FD;
+  background-color: #F3F7FD;
+}
+
+tbody th {
+  font-weight: normal;
+  color: #0F2439;
+}
+
+tfoot th,
+tfoot td {
+  font-weight: bold;
+  border-top: 2px solid #0F2439;
 }
 
 /* Forms */
@@ -230,10 +241,11 @@ form {
 .field {
   display: flex;
   flex-direction: column;
-  gap: 0.4em;
+  gap: .4em;
 }
 
-.field label, legend {
+.field label,
+legend {
   font-weight: bold;
   color: #0F2439;
 }
@@ -242,19 +254,21 @@ input[type="text"],
 input[type="email"],
 select,
 textarea {
-font: inherit;
-padding: .7em .9em;
-border: 1px solid #B8C7DD;
-border-radius: 8px;
-background-color: #FFFFFF;
+  font: inherit;
+  padding: .7em .9em;
+  border: 1px solid #B8C7DD;
+  border-radius: 8px;
+  background-color: #FFFFFF;
 }
 
 textarea {
   resize: vertical;
 }
 
-input:focus, select:focus, textarea:focus {
-  outline: 3px solid #4494D4;
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #4494DA;
   outline-offset: 2px;
 }
 
@@ -274,7 +288,7 @@ button {
   font-weight: bold;
   background-color: #0F2439;
   color: #FFFFFF;
-  padding: 0.8em 1.75em;
+  padding: .8em 1.75em;
   border: none;
   border-radius: 999px;
   cursor: pointer;
@@ -282,10 +296,19 @@ button {
 }
 
 button:hover {
-  background-color: #4494D4;
+  background-color: #2A6FB0;
 }
 
 button:focus {
-  outline: 3px solid #4494D4;
+  outline: 3px solid #4494DA;
   outline-offset: 2px;
+}
+
+.form-message {
+  background-color: #F3F7FD;
+  border: 1px solid #DCE6F5;
+  border-radius: 8 px;
+  padding: 1em 1.25em;
+  margin: 0;
+  color: #0F2439;
 }
