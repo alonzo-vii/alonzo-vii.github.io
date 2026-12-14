@@ -3,26 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Pixel Gallery</title>
-    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <title>The Pixel Gallery - About Me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.png" />
     <link rel="stylesheet" href="pixel_gallery.css" />
+    <script src="pixel_gallery.js" defer></script>
 </head>
 
 <body>
+
     <header>
         <h1>The Pixel Gallery</h1>
         <h2>About Me</h2>
     </header>
-    <nav>
-        <ul>
-            <li><a href="index.html">About Me</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="history.html">History</a></li>
-            <li><a href="specifications.html">Specifications</a></li>
-        </ul>
-    </nav>
+
+    <div id="wrapper">
+
+        <nav>
+            <ul>
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="card">
+                <figure>
+                    <img src="images/pixel_me.png" alt="Pixel art self-portrait of Alonzo" class="piece" />
+                    <figcaption>Alonzo</figcaption>
+                </figure>
+                <h3>About Me</h3>
+                <p>
+                    My name is Alonzo, and I am a <a href="https://www.usu.edu/online/degrees/bachelor/hedi" target="_blank">HEDI</a> 
+                    major at Utah State University. I've been playing videogames since I was very young, and through videogames
+                    I've discovered a love for the medium of pixel art.
+                </p>
+                <p>
+                    I first started making pixel art in 2023 when I discovered a program called <a href="https://aseprite.org/" target="_blank">aseprite</a> 
+                    (I've since used other programs, but if you're thinking about trying out pixel art I cannot recommend aseprite enough.) 
+                    I didn't have much experience with creating digital art back then, but I found the simplicity of pixel art allowed for an easy 
+                    transition from more traditional media. Since then I've spent many hours making pixellated designs, using it 
+                    mostly as a recreational space to relax. Pixel art has been a valuable creative outlet for me, 
+                    and so I want to share it with more people.
+                </p>
+                <p>
+                    The Pixel Gallery is a project I made for the USU IS 5700 course. My goal with this site was to give people some insight
+                    into pixel art, with a short <a href="history.html">history</a> of pixel art and some <a href="gallery.html">examples</a> 
+                    of my own designs.
+
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Request a Custom Piece</h2>
+
+                <p>
+                    Want a piece of your own? Tell me a little about what you have in mind and I will
+                    send back a draft.
+                </p>
+
+                <form action="https://httpbin.org/post" method="post" target="_blank" id="commission-form">
+                    <p id="form-message" class="form-message" aria-live="polite" hidden></p>
+
+                    <div class="field">
+                        <label for="full-name">Full name</label>
+                        <input type="text" id="full-name" name="full-name" required />
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                    </div>
+
+                    <fieldset>
+                        <legend>Canvas size</legend>
+                        <input type="radio" id="size-small" name="size" value="small" required />
+                        <label for="size-small">Small (16 x 16 or less)</label>
+                        <input type="radio" id="size-large" name="size" value="large" />
+                        <label for="size-large">Large (32 x 32 and up)</label>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="" disabled selected>Choose a subject</option>
+                            <option value="creature">A creature or character</option>
+                            <option value="landscape">A landscape</option>
+                            <option value="object">An object or item</option>
+                            <option value="portrait">A portrait</option>
+                            <option value="undecided">I'm not sure yet</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="details">Details or ideas</label>
+                        <textarea id="details" name="details" rows="5" placeholder="Describe colors, mood, or anything else you would like me to know."></textarea>
+                    </div>
+
+                    <button type="submit">Send My Request</button>
+
+                </form>
+            </div>
+        </main>
+
+    </div>
+
     <footer>
       <p>Alonzo's Site - Made for USU course IS 5700 - All rights reserved.</p>
     </footer>
+
 </body>
 </html>

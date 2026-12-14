@@ -3,26 +3,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Pixel Gallery</title>
-    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <title>The Pixel Gallery - History</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.png" />
     <link rel="stylesheet" href="pixel_gallery.css" />
 </head>
 
 <body>
+
     <header>
         <h1>The Pixel Gallery</h1>
         <h2>History</h2>
     </header>
-    <nav>
-        <ul>
-            <li><a href="index.html">About Me</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="history.html">History</a></li>
-            <li><a href="specifications.html">Specifications</a></li>
-        </ul>
-    </nav>
+
+    <div id="wrapper">
+
+        <nav>
+            <ul>
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="gallery-intro">
+                <h2>A Short History of Pixel Art</h2>
+                <p>
+                    A pixel is the smallest dot a screen can show. Pixel art is the artistic practice of making images
+                    from very few pixels, allowing for complex images to be made with harsh digital restrictions. 
+                    It began as a technical necessity and grew into a style that artists today still choose on purpose.
+                </p>
+            </section>
+
+            <section>
+                <h2>Before Pixels: Mosaics and Cross-Stitch</h2>
+                <p>
+                    Long before computers, people were already building pictures out of small, uniform
+                    units. Mosaics are among the oldest examples. Artists in the ancient world set tiny
+                    pieces of stone, glass, and ceramic, called tesserae, into plaster to make
+                    images that could cover whole floors and walls. Each tile is a single flat color, and the
+                    picture only appears when you step back and let the pieces blend together.
+                </p>
+                <p>
+                    Cross-stitch works the same way with thread. Stitchers follow a chart on a
+                    fabric woven in an even grid, and each X stitch fills one square with one color. A
+                    pattern chart looks very much like a pixel art file, and the rules are just as strict:
+                    a fixed grid, a limited palette, and no way to blend colors other than placing them side by side.
+                </p>
+                <p>
+                    Pixel art inherited this way of working. The grid, the small palette, and the habit of
+                    letting the viewer's eye do the mixing were all in place centuries before the first
+                    screen lit up. The motif below is shown twice, once as a mosaic and once as a
+                    cross-stitch chart, using exactly the same grid of squares.
+                </p>
+
+                <div class="gallery">
+                    <figure class="exhibit">
+                        <img class="exhibit-img" src="images/dog_mosaic.jpg"
+                             alt="A mosaic of a black dog on a leash.">
+                        <figcaption>
+                            This mosaic was made in Pompeii over 1000 years ago, yet is reminiscent of pixel designs made today.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="exhibit">
+                        <img class="exhibit-img" src="images/cross_stitch.jpg"
+                             alt="A red and black geometric cross-stitch design.">
+                        <figcaption>
+                            Each X fills one square of the fabric grid, similar to pixels in a display grid.
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section>
+                <h2>Pixel Art in Games Through the Decades</h2>
+                <p>
+                    From the inception of videogames in the 70's up to the games of the modern day, pixel art has long
+                    had a close relationship with videogame development.
+                </p>
+            </section>
+
+            <article>
+                <h3><span class="label">1970s</span> Origins</h3>
+                <p>
+                    Early arcade machines and home computers could only display a few colors at very
+                    low resolutions. Artists and programmers drew characters directly onto small grids,
+                    because there was no room for anything more detailed. Videogames and digital graphics
+                    were both still in very early stages of development in the 70's. Some people don't consider
+                    graphics from this period pixel art at all, but it was nevertheless an important starting
+                    place for what was to come later.
+                </p>
+
+                <div class="gallery">
+                    <figure class="exhibit">
+                        <img class="exhibit-img" src="images/pong.gif"
+                             alt="An example of the imagery and gameplay of Pong.">
+                        <figcaption>
+                            Pong is an example of how simple pixel-based imagery in a game can be.
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article>
+                <h3><span class="label">1980s</span> Consoles Bring It Home</h3>
+                <p>
+                    Home consoles such as the Nintendo Entertainment System made pixel art familiar to
+                    millions of players. Hardware limits on sprite size and colors per sprite shaped a
+                    whole generation of character design.
+                </p>
+
+                <div class="gallery">
+                    <figure class="exhibit">
+                        <img class="exhibit-img" src="images/mario.png"
+                             alt="Mario hitting Gumbas with fireballs.">
+                        <figcaption>
+                            Pixel art from one of the most famous videogames ever, Super Mario Bros.
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article>
+                <h3><span class="label">1990s</span> Pushing the Limits</h3>
+                <p>
+                    As hardware improved, artists used larger canvases, bigger palettes, and techniques
+                    like dithering to suggest shading and texture. As 3D games entered the scene pixel art started to become
+                    less common. However, games like Doom showed that 3D graphics and pixel-based imagery could
+                    coexist in a game, laying the foundation for a later revival.
+                </p>
+
+                <div class="gallery">
+                    <figure class="exhibit">
+                        <img class="exhibit-img" src="images/doom.png"
+                             alt="A screenshot from Doom.">
+                        <figcaption>
+                            Doom was an early example of a game which mixed a 3D environment and pixel graphics.
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article>
+                <h3><span class="label">2010s and Beyond</span> A Deliberate Revival</h3>
+                <p>
+                    Independent developers brought pixel art back as an artistic choice rather than a
+                    hardware limit. Today the style is common in indie games, animation, and digital
+                    illustration.
+                </p>
+
+                <div class="gallery">
+                    <figure class="exhibit">
+                        <img class="exhibit-img" src="images/minecraft.png"
+                             alt="A hill in Minecraft.">
+                        <figcaption>
+                            Minecraft is the best-selling videogame of all time, and makes extensive use of pixel art. Like Doom,
+                            it uses pixellated imagery as textures within a 3D world.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="exhibit">
+                        <img class="exhibit-img" src="images/stardew.png"
+                             alt="The landscape from the titlescreen of Stardew Valley">
+                        <figcaption>
+                            Stardew Valley is a visually-rich pixellated indie game, and is one of my favorites.
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+        </main>
+
+    </div>
+
     <footer>
       <p>Alonzo's Site - Made for USU course IS 5700 - All rights reserved.</p>
     </footer>
+
 </body>
 </html>
